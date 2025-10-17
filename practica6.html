@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tecnologías Emergentes</title>
+    <link rel="stylesheet" href="./practica6.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#sec5">Inicio</a></li>
+            <li><a href="#sec1">Datos</a></li>
+            <li><a href="#sec6">Temas</a></li>
+            <li><a href="#sec3">Formulario 1</a></li>
+            <li><a href="#sec2">Horarios</a></li>
+            <li><a href="#sec7">Formulario 2</a></li>
+            <li><a href="#sec4">Datos Extra</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="sec5">
+            <h1>Tecnologías Emergentes</h1>
+            <p>Hola Mundo desde Tecnologías Emergentes</p>
+            <hr>
+        </section>
+
+        <section id="sec1">
+            <h2>Datos:</h2>
+            <h2 class="nombre">NOMBRES: Frank Jaison</h2>
+            <h2 class="apellido">APELLIDOS: Aban Flores</h2>
+            <h2 class="semestre">SEMESTRE: 4° Semestre</h2>
+            <h2 class="fecha">Fecha: 16/10/2025</h2>
+            <h2 class="ci">CI: 10689081</h2>
+            <hr>
+        </section>
+
+        <section id="sec6">
+            <h2>Temas</h2>
+
+            <h3>Inteligencia Artificial (IA)</h3>
+            <ul>
+                <li><b>Aprendizaje automático:</b> La IA aprende de los datos para hacer predicciones o tomar decisiones sin programación explícita.</li>
+                <li><b>Visión por computadora:</b> Permite a las máquinas reconocer objetos, rostros y escenas a partir de imágenes o videos.</li>
+                <li><b>Procesamiento del lenguaje natural:</b> Hace posible que las computadoras comprendan y respondan al lenguaje humano.</li>
+            </ul>
+
+            <h3>Ciberseguridad</h3>
+            <ul>
+                <li><b>Phishing:</b> Técnica usada por atacantes para engañar a los usuarios y obtener contraseñas o datos personales.</li>
+                <li><b>Firewall:</b> Sistema que bloquea accesos no autorizados y protege la red de ataques externos.</li>
+                <li><b>Contraseñas seguras:</b> Combinaciones de letras, números y símbolos que reducen el riesgo de robo de cuentas.</li>
+            </ul>
+        </section>
+
+        <section id="sec3">
+            <h2>Formulario</h2>
+            <form>
+                <label>Nombres:</label>
+                <input type="text" name="Nombre" placeholder="Frank Jaison" required>
+
+                <label>Apellidos:</label>
+                <input type="text" name="Apellidos" placeholder="Aban Flores" required>
+
+                <label>Ciudad:</label>
+                <input list="Ciudades" name="Ciudad" placeholder="Escribe o Selecciona" required>
+                <datalist id="Ciudades">
+                    <option value="La Paz"><option value="Cochabamba"><option value="Chuquisaca">
+                    <option value="Santa Cruz"><option value="Potosí"><option value="Tarija">
+                    <option value="Oruro"><option value="Pando"><option value="Beni">
+                </datalist>
+
+                <label>Fecha:</label>
+                <input type="date" required>
+
+                <label>Hora:</label>
+                <input type="time" required>
+
+                <label>Email:</label>
+                <input type="email" placeholder="frankaban863@gmail.com" required>
+
+                <label>Número de Celular:</label>
+                <input type="number" placeholder="Número de celular" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+         <table>
+          <table border="1" cellpadding="8" cellspacing="0" width="90%">
+      <tr>
+        <th bgcolor="#dddddd"></th>
+        <th bgcolor="#dddddd">Lunes</th>
+        <th bgcolor="#dddddd">Martes</th>
+        <th bgcolor="#dddddd">Miércoles</th>
+        <th bgcolor="#dddddd">Jueves</th>
+        <th bgcolor="#dddddd">Viernes</th>
+      </tr>
+
+      <tr><td>07:45 - 08:30</td><td></td><td></td><td></td>
+          <td bgcolor="#e74c3c"><font color="#ffffff">SIS415</font></td><td></td></tr>
+
+      <tr><td>08:30 - 09:15</td><td></td><td></td><td></td>
+          <td bgcolor="#e74c3c"><font color="#ffffff">SIS415</font></td><td></td></tr>
+
+      <tr><td>09:15 - 10:00</td><td></td>
+          <td></td><td></td>
+          <td bgcolor="#e74c3c"><font color="#ffffff">SIS415</font></td><td></td></tr>
+
+      <tr><td>10:00 - 10:45</td><td></td>
+          <td bgcolor="#d98880"><font color="#ffffff">SIS443</font></td>
+          <td bgcolor="#8e44ad"><font color="#ffffff">SIS421</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td><td></td></tr>
+
+      <tr><td>10:45 - 11:30</td><td></td>
+          <td bgcolor="#d98880"><font color="#ffffff">SIS443</font></td>
+          <td bgcolor="#8e44ad"><font color="#ffffff">SIS421</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td><td></td></tr>
+
+      <tr><td>11:30 - 12:15</td><td></td>
+          <td bgcolor="#d98880"><font color="#ffffff">SIS443</font></td>
+          <td bgcolor="#8e44ad"><font color="#ffffff">SIS421</font></td>
+          <td></td><td></td></tr>
+        <tr><td></td><td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td></tr>
+      <tr><td>14:00 - 14:45</td><td></td><td></td>
+          <td bgcolor="#27ae60"><font color="#ffffff">SIS416</font></td><td></td><td></td></tr>
+
+      <tr><td>14:45 - 15:30</td><td></td><td></td>
+          <td bgcolor="#27ae60"><font color="#ffffff">SIS416</font></td><td></td><td></td></tr>
+
+      <tr><td>15:30 - 16:15</td><td></td><td></td>
+          <td bgcolor="#27ae60"><font color="#ffffff">SIS416</font></td><td></td><td></td></tr>
+
+      <tr><td>16:15 - 17:00</td>
+          <td bgcolor="#e74c3c"><font color="#ffffff">SIS415</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td>
+          <td bgcolor="#d98880"><font color="#ffffff">SIS443</font></td>
+          <td></td></tr>
+
+      <tr><td>17:00 - 17:45</td>
+          <td bgcolor="#e74c3c"><font color="#ffffff">SIS415</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td>
+          <td bgcolor="#d98880"><font color="#ffffff">SIS443</font></td>
+          <td></td></tr>
+
+      <tr><td>17:45 - 18:30</td>
+          <td bgcolor="#e74c3c"><font color="#ffffff">SIS415</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td>
+          <td bgcolor="#3498db"><font color="#ffffff">SIS414</font></td>
+          <td bgcolor="#d98880"><font color="#ffffff">SIS443</font></td>
+          <td></td></tr>
+
+      <tr><td>18:30 - 19:15</td>
+          <td bgcolor="#f1c40f"><font color="#000000">SIS420</font></td>
+          <td bgcolor="#27ae60"><font color="#ffffff">SIS416</font></td>
+          <td bgcolor="#f1c40f"><font color="#000000">SIS420</font></td>
+          <td bgcolor="#8e44ad"><font color="#ffffff">SIS421</font></td>
+          <td></td></tr>
+
+      <tr><td>19:15 - 20:00</td>
+          <td bgcolor="#f1c40f"><font color="#000000">SIS420</font></td>
+          <td bgcolor="#27ae60"><font color="#ffffff">SIS416</font></td>
+          <td bgcolor="#f1c40f"><font color="#000000">SIS420</font></td>
+          <td bgcolor="#8e44ad"><font color="#ffffff">SIS421</font></td>
+          <td></td></tr>
+
+      <tr><td>20:00 - 20:45</td>
+          <td bgcolor="#f1c40f"><font color="#000000">SIS420</font></td>
+          <td bgcolor="#27ae60"><font color="#ffffff">SIS416</font></td>
+          <td bgcolor="#f1c40f"><font color="#000000">SIS420</font></td>
+          <td bgcolor="#8e44ad"><font color="#ffffff">SIS421</font></td>
+          <td></td></tr>
+
+      <tr><td>20:45 - 21:30</td><td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td></tr>
+        </table>
+        <section id="sec2">
+            <h3>Horario:</h3>
+        </section>
+        <section id="sec7">
+            <h3>Formulario 2</h3>
+            <form action="procesar.php" method="post">
+                <fieldset>
+                    <legend>Datos personales</legend>
+                    <label>Nombre: <input type="text" name="nombre"></label><br>
+                    <label>Apellidos: <input type="text" name="apellido"></label><br>
+                    <label>Ciudad:</label>
+                    <input list="ciudades" id="ciudad" name="ciudad" placeholder="Escribe o selecciona">
+                    <datalist id="ciudades">
+                        <option value="La Paz"><option value="Cochabamba"><option value="Chuquisaca">
+                        <option value="Santa Cruz"><option value="Potosí"><option value="Tarija">
+                        <option value="Oruro"><option value="Pando"><option value="Beni">
+                    </datalist><br>
+                    <label>Fecha:</label>
+                    <input type="date">
+                    <label>Hora:</label>
+                    <input type="time">
+                </fieldset>
+            </form>
+        </section>
+
+        <section id="sec4">
+            <h3>OTROS DATOS:</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit... (texto de ejemplo)</p>
+        </section>
+    </main>
+
+    <footer>
+        Ingeniería de Sistemas - Sede Tupiza <br>
+        TODOS LOS DERECHOS RESERVADOS ©2025 <br>
+        Tecnologías Emergentes
+    </footer>
+</body>
+</html>
